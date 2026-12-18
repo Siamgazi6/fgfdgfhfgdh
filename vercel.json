@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://search.app/?https://vip.linkbuzz.online/url70", 
+      "destination": "https://search.app/?https://vip.linkbuzz.online/url70/?utm_source=Saim&utm_medium=Saim", 
       "permanent": true 
     } 
   ] 
